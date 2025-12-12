@@ -1,0 +1,5 @@
+-I/usr/src/linux-hwe-6.14-headers-6.14.0-36/include
+-I/usr/src/linux-hwe-6.14-headers-6.14.0-36/arch/x86/include
+-D__KERNEL__
+-DMODULE
+-std=gnu11
